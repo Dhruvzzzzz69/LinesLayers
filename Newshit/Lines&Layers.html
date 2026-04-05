@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lines&Layers Studio | ROHAN BHARTI</title>
+  <meta
+    name="description"
+    content="Lines&Layers Studio presents the fine art portfolio of ROHAN BHARTI, including original paintings, curated collections, pricing filters, and bespoke live wedding painting packages."
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#top">
+        <span class="brand-mark">LL</span>
+        <span>
+          <strong>Lines&Layers Studio</strong>
+          <small>By ROHAN BHARTI</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#collections">Collections</a>
+        <a href="./live-wedding-painting.html">Live Wedding Painting</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">Lines&Layers Studio by ROHAN BHARTI</p>
+          <h1>Original paintings, commissioned works, and immersive live wedding art.</h1>
+          <p class="hero-text">
+            This first build presents ROHAN BHARTI professionally with a premium portfolio layout,
+            collection-based browsing, clear artwork pricing, and a dedicated wedding painting panel
+            ready for your final content.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#portfolio">Explore Paintings</a>
+            <a class="button ghost" href="./live-wedding-painting.html">View Live Painting Page</a>
+          </div>
+
+          <div class="stat-row">
+            <article>
+              <strong id="artwork-total">12</strong>
+              <span>Portfolio-ready works</span>
+            </article>
+            <article>
+              <strong>3</strong>
+              <span>Wedding package tiers</span>
+            </article>
+            <article>
+              <strong>1:1</strong>
+              <span>Commission consultation flow</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame hero-frame-main">
+            <div class="frame-label">Featured Collection</div>
+            <h2>Echoes of Light</h2>
+            <p>Large-format originals built around warmth, movement, and storytelling.</p>
+          </div>
+          <div class="hero-frame hero-frame-accent">
+            <span>Live on-site painting</span>
+            <strong>Wedding heirloom experiences</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="value-grid section reveal" id="collections">
+        <article class="value-card">
+          <h3>Portfolio-First Presentation</h3>
+          <p>Each artwork appears in a refined card with size, medium, status, and pricing designed for collector confidence.</p>
+        </article>
+        <article class="value-card">
+          <h3>Smart Browsing Filters</h3>
+          <p>Visitors can narrow the collection by painting range, medium, collection theme, availability, and budget cap.</p>
+        </article>
+        <article class="value-card">
+          <h3>Dedicated Wedding Service</h3>
+          <p>A dedicated service page presents live wedding painting packages, pricing varieties, process, and booking details more professionally.</p>
+        </article>
+      </section>
+
+      <section class="portfolio section reveal" id="portfolio">
+        <div class="section-heading">
+          <p class="eyebrow">Artwork portfolio</p>
+          <h2>Browse ROHAN BHARTI's paintings with clear filters and pricing.</h2>
+          <p>
+            Use the controls to explore collection themes, painting ranges, medium, availability,
+            and maximum budget. Each card opens a richer detail view.
+          </p>
+        </div>
+
+        <div class="portfolio-layout">
+          <aside class="filter-panel">
+            <div class="filter-panel-head">
+              <h3>Refine Collection</h3>
+              <button class="text-button" id="resetFilters" type="button">Reset</button>
+            </div>
+
+            <label class="field">
+              <span>Search artwork</span>
+              <input type="search" id="searchInput" placeholder="Title, collection, or mood">
+            </label>
+
+            <label class="field">
+              <span>Collection</span>
+              <select id="collectionFilter">
+                <option value="all">All collections</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Medium</span>
+              <select id="mediumFilter">
+                <option value="all">All mediums</option>
+              </select>
+            </label>
+
+            <div class="field">
+              <span>Painting range</span>
+              <div class="chip-group" id="sizeFilter">
+                <button class="chip active" type="button" data-size="all">All</button>
+                <button class="chip" type="button" data-size="Small">Small</button>
+                <button class="chip" type="button" data-size="Medium">Medium</button>
+                <button class="chip" type="button" data-size="Large">Large</button>
+              </div>
+            </div>
+
+            <label class="field">
+              <span>Maximum budget</span>
+              <div class="range-wrap">
+                <input type="range" id="priceFilter" min="25000" max="250000" step="5000" value="250000">
+                <strong id="priceFilterValue">Up to Rs. 2,50,000</strong>
+              </div>
+            </label>
+
+            <label class="field">
+              <span>Status</span>
+              <select id="statusFilter">
+                <option value="all">Available & sold</option>
+                <option value="Available">Available</option>
+                <option value="Commission">Commission</option>
+                <option value="Reserved">Reserved</option>
+                <option value="Sold">Sold</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Sort by</span>
+              <select id="sortFilter">
+                <option value="featured">Featured first</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+                <option value="year-desc">Newest first</option>
+              </select>
+            </label>
+          </aside>
+
+          <div class="gallery-panel">
+            <div class="gallery-toolbar">
+              <div>
+                <p class="toolbar-label">Current view</p>
+                <h3 id="resultsSummary">12 works shown</h3>
+              </div>
+              <div class="legend">
+                <span><i class="swatch available"></i> Available</span>
+                <span><i class="swatch commission"></i> Commission</span>
+                <span><i class="swatch sold"></i> Sold/Reserved</span>
+              </div>
+            </div>
+
+            <div class="gallery-grid" id="galleryGrid"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="spotlight section reveal">
+        <div class="spotlight-card">
+          <div>
+            <p class="eyebrow">Collector experience</p>
+            <h2>Built to support originals, commissions, and future detail pages.</h2>
+          </div>
+          <p>
+            This version already supports a structured portfolio workflow. Once you share ROHAN BHARTI's
+            final artwork list, dimensions, stories, and actual prices, we can replace every
+            placeholder and make it fully authentic.
+          </p>
+        </div>
+      </section>
+
+      <section class="wedding section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Dedicated service page</p>
+          <h2>Live wedding painting now has its own premium page.</h2>
+          <p>
+            The homepage now stays focused on the portfolio, while the live painting experience opens
+            as a separate service page for a more polished and professional client journey.
+          </p>
+        </div>
+
+        <div class="wedding-layout">
+          <article class="wedding-story">
+            <div class="story-panel">
+              <span class="story-badge">Professional service redirect</span>
+              <h3>Open the dedicated live painting page for packages, process, and full details.</h3>
+              <p>
+                Couples can now move from the main portfolio into a focused service page with clearer
+                pricing presentation, a more premium story flow, and a stronger enquiry path.
+              </p>
+              <div class="hero-actions">
+                <a class="button primary" href="./live-wedding-painting.html">Open Live Painting Page</a>
+                <a class="button ghost" href="#contact">Enquire From Homepage</a>
+              </div>
+            </div>
+
+            <div class="service-points">
+              <article>
+                <h4>Separate experience</h4>
+                <p>The service now feels distinct from the painting gallery, which makes the website look more intentional and high-end.</p>
+              </article>
+              <article>
+                <h4>Clear conversion path</h4>
+                <p>Visitors can land on a page focused only on live wedding painting instead of scrolling through mixed homepage content.</p>
+              </article>
+              <article>
+                <h4>Premium presentation</h4>
+                <p>Package pricing, inclusions, and booking notes are now framed as a standalone service offer for ROHAN BHARTI.</p>
+              </article>
+            </div>
+          </article>
+
+          <div class="service-points">
+            <article>
+              <h4>What the dedicated page includes</h4>
+              <p>Service overview, live painting packages, ideal moments, timeline, and direct booking calls to action.</p>
+            </article>
+            <article>
+              <h4>Who it is for</h4>
+              <p>Couples, planners, and families looking for a refined event-art experience and heirloom-style keepsake painting.</p>
+            </article>
+            <article>
+              <h4>Navigation flow</h4>
+              <p>The header, hero button, and artwork modal now all redirect to the standalone live wedding painting page.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="process section reveal" id="process">
+        <div class="section-heading">
+          <p class="eyebrow">How it works</p>
+          <h2>A simple process for collectors and wedding clients.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-step">
+            <span>01</span>
+            <h3>Discovery & curation</h3>
+            <p>Visitors browse artworks by collection, painting range, and pricing to shortlist what fits their taste and budget.</p>
+          </article>
+          <article class="timeline-step">
+            <span>02</span>
+            <h3>Consultation</h3>
+            <p>Collectors can enquire about originals or request a similar commissioned piece aligned with their preferred scale and palette.</p>
+          </article>
+          <article class="timeline-step">
+            <span>03</span>
+            <h3>Execution & delivery</h3>
+            <p>For live weddings, ROHAN BHARTI paints on-site and finalizes the work in the studio before handover or shipment.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section reveal" id="contact">
+        <div class="contact-card">
+          <div>
+            <p class="eyebrow">Next step</p>
+            <h2>Ready for the full ROHAN BHARTI portfolio details.</h2>
+            <p>
+              The structure is prepared. In the next round, send the full biography, real
+              painting list, dimensions, prices, and wedding service specifics, and we can turn this into the final live portfolio for Lines&Layers Studio.
+            </p>
+            <div class="contact-direct">
+              <span>Direct contact with the artist</span>
+              <a href="tel:+918779664605">87796 64605</a>
+              <p>Call or WhatsApp ROHAN BHARTI directly for painting enquiries and commissions.</p>
+            </div>
+          </div>
+
+          <form class="contact-form">
+            <label class="field">
+              <span>Name</span>
+              <input type="text" placeholder="Collector or couple name">
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" placeholder="name@example.com">
+            </label>
+            <label class="field">
+              <span>Interested in</span>
+              <select>
+                <option>Original painting</option>
+                <option>Commission artwork</option>
+                <option>Live wedding painting</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Project note</span>
+              <textarea rows="4" placeholder="Share the mood, size, or event details"></textarea>
+            </label>
+            <button class="button primary" type="button">Send Enquiry</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="art-modal" id="artModal">
+    <div class="art-modal__backdrop" data-close="true"></div>
+    <div class="art-modal__panel" role="document">
+      <button class="art-modal__close" id="closeModal" type="button" aria-label="Close artwork details">Close</button>
+      <div class="art-modal__visual" id="modalVisual"></div>
+      <div class="art-modal__content">
+        <p class="eyebrow" id="modalCollection"></p>
+        <h2 id="modalTitle"></h2>
+        <p class="modal-price" id="modalPrice"></p>
+        <p id="modalDescription"></p>
+
+        <div class="modal-meta" id="modalMeta"></div>
+
+        <div class="modal-actions">
+          <a class="button primary" href="#contact">Enquire About This Work</a>
+          <a class="button ghost" href="./live-wedding-painting.html">View Wedding Services</a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
